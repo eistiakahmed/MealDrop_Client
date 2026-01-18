@@ -1,0 +1,16 @@
+'use client';
+
+export default function UserProfilePage() {
+  return (
+    <div>
+      <h1 className="text-3xl font-bold mb-8">Profile</h1>
+      <div className="bg-white p-6 rounded-lg shadow">
+        <form className="space-y-4">
+          <input type="text" placeholder="Name" className="w-full px-4 py-2 border rounded" />
+          <input type="email" placeholder="Email" className="w-full px-4 py-2 border rounded" />
+          <button className="bg-orange-600 text-white px-6 py-2 rounded">Update</button>
+        </form>
+      </div>
+    </div>
+  );
+}
