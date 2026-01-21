@@ -23,8 +23,8 @@ export default function Navbar() {
   );
 
   return (
-    <div className="bg-base-100">
-      <div className="navbar w-11/12 mx-auto ">
+    <div className=" w-11/12 mx-auto border-2 rounded-2xl px-4 py-2">
+      <div className="navbar rounded-2xl">
         <div className="navbar-start">
           <div className="dropdown">
             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -66,4 +66,6 @@ export default function Navbar() {
       </div>
     </div>
   );
+
+  
 }
